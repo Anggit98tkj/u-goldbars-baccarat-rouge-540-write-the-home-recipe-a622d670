@@ -12,4 +12,4 @@ A short DIY recipe that recreates the Baccarat Rouge 540 scent at home from its 
 python3 main.py
 ```
 
-This writes the recipe to `/output/entry.txt` (977 characters, UTF-8).
+This writes the recipe to `/output/entry.txt` (983 characters, UTF-8).
